@@ -382,3 +382,9 @@ a:hover {
 p {
     line-height: 1.7;
 }
+/* Responsive Image Styling */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
