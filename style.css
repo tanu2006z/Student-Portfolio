@@ -378,3 +378,7 @@ a:hover {
     color: #777;
     text-decoration: underline;
 }
+/* Paragraph Line Height */
+p {
+    line-height: 1.7;
+}
