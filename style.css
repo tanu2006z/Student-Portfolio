@@ -1,3 +1,5 @@
+/* Basic website styling */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,66 +8,26 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6fb;
+    background-color: #f4f6f9;
     color: #333;
-}
-
-header {
-    background-color: #172554;
-    color: white;
-    padding: 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-header h1 {
-    font-size: 28px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-    font-size: 16px;
-}
-
-nav a:hover {
-    color: #93c5fd;
-}
-
-section {
-    padding: 60px 10%;
-    text-align: center;
-}
-
-section h2 {
-    color: #172554;
-    margin-bottom: 20px;
-    font-size: 30px;
-}
-
-section p {
-    font-size: 18px;
     line-height: 1.6;
 }
 
-#home {
-    background-color: #dbeafe;
-    padding: 100px 10%;
-}
-
-#about, #contact {
-    background-color: white;
-}
-
-#skills {
-    background-color: #eff6ff;
-}
-
-footer {
-    background-color: #172554;
-    color: white;
+header {
     text-align: center;
-    padding: 20px;
+    padding: 40px 20px;
+    background-color: #263b5e;
+    color: white;
+}
+
+section {
+    padding: 30px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #263b5e;
+    margin-bottom: 15px;
 }
