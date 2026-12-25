@@ -388,3 +388,17 @@ img {
     height: auto;
     display: block;
 }
+/* Responsive Navigation */
+@media (max-width: 600px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
