@@ -402,3 +402,18 @@ img {
         padding: 8px;
     }
 }
+/* Responsive Layout for Mobile */
+@media (max-width: 600px) {
+    section {
+        padding: 25px 15px;
+        margin-top: 20px;
+    }
+
+    section h2 {
+        font-size: 22px;
+    }
+
+    section p {
+        font-size: 15px;
+    }
+}
