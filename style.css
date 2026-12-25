@@ -136,3 +136,15 @@ section h2 {
 .education-item p {
     margin: 5px 0;
 }
+.skill,
+.project,
+.education-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill:hover,
+.project:hover,
+.education-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
