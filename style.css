@@ -91,3 +91,20 @@ section h2 {
 .skill p {
     font-size: 15px;
 }
+.project {
+    margin: 15px 0;
+    padding: 20px;
+    background-color: #eef3fa;
+    border-radius: 8px;
+    border-left: 4px solid #263b5e;
+}
+
+.project h3 {
+    color: #263b5e;
+    margin-bottom: 8px;
+}
+
+.project p {
+    font-size: 15px;
+    line-height: 1.7;
+}
