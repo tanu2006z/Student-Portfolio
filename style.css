@@ -280,3 +280,7 @@ a {
 .social-links a:hover {
     background-color: #555;
 }
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
