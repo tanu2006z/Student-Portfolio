@@ -417,3 +417,8 @@ img {
         font-size: 15px;
     }
 }
+/* Heading Text Transform */
+section h2 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
