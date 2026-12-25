@@ -295,3 +295,12 @@ nav a:hover {
     border-radius: 5px;
     padding: 8px 12px;
 }
+/* Button Hover Animation */
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
