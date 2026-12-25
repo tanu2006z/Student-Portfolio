@@ -41,3 +41,22 @@ header p {
     font-size: 18px;
     color: #e0e7f1;
 }
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 15px;
+    background-color: #1b2d48;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
