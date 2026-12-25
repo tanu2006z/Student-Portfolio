@@ -108,3 +108,15 @@ section h2 {
     font-size: 15px;
     line-height: 1.7;
 }
+.contact-info {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #eef3fa;
+    border-radius: 8px;
+    border-left: 4px solid #263b5e;
+}
+
+.contact-info p {
+    margin: 10px 0;
+    font-size: 16px;
+}
